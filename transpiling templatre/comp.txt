@@ -1,0 +1,16 @@
+
+
+
+action MoveCorrected
+{
+	Move()
+}
+
+
+stanza Debug
+{
+	Move(forward).until(sees_tape)
+	Turn(left).for_time(1000)
+
+	MoveCorrected(forward).until(sees_tape)
+}
